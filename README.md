@@ -8,7 +8,7 @@ I am an AI engineer and architect with 10+ years of experience in Artificial Int
 
 I hold a Ph.D. in Computer Science from the University of Fribourg, Switzerland. My work focuses on designing and building production-ready AI systems, bridging advanced AI research with real-world business applications.
 
-I have worked across research and industry, including Tencent, WenYin, HSBC, and IBM, with experience spanning AI research, algorithm engineering, enterprise AI architecture, and intelligent applications.
+I have worked across research and industry, including Tencent, HSBC, and IBM, with experience spanning AI research, algorithm engineering, enterprise AI architecture, and intelligent applications.
 
 ### What I Build
 
@@ -30,14 +30,9 @@ I have worked across research and industry, including Tencent, WenYin, HSBC, and
 
 - Ph.D. in Computer Science — University of Fribourg, Switzerland.
 - AI / Data Science experience across Europe and China.
-- Previous experience at Tencent, WenYin, HSBC, and IBM.
+- Previous experience at Tencent, HSBC, and IBM.
 
 ### Research
-
-- 16 research publications.
-- 530+ academic citations.
-- h-index: 11.
-- 2 patents.
 
 Research interests include Machine Learning, Deep Learning, Probabilistic Graphical Models, NLP, and Document Intelligence.
 
