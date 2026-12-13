@@ -28,6 +28,8 @@ Experienced in bridging AI research and engineering, building intelligent applic
 
 Research interests: Machine Learning, Deep Learning, Probabilistic Graphical Models, NLP, and Document Intelligence.
 
+📚 [Google Scholar](https://scholar.google.com/citations?user=KKH0kNAAAAAJ&hl=en)
+
 ### 📫 Connect
 
 - **GitHub:** [@ck-unifr](https://github.com/ck-unifr)
