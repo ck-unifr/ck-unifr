@@ -1,43 +1,33 @@
 # Kai Chen
 
-### AI Architect · Applied AI Engineer · Ph.D. in Computer Science
+### AI Architect · Applied AI Engineer · Ph.D.
 
-**Building AI systems that solve real-world problems.**
+**Building practical AI systems that solve real-world problems.**
 
-I am an AI engineer and architect with 10+ years of experience in Artificial Intelligence, Machine Learning, NLP, and Data Science.
+AI engineer and architect with **10+ years of experience** in AI, Machine Learning, NLP, and Data Science. Ph.D. in Computer Science from the **University of Fribourg, Switzerland**.
 
-I hold a Ph.D. in Computer Science from the University of Fribourg, Switzerland. My work focuses on designing and building production-ready AI systems, bridging advanced AI research with real-world business applications.
+Experienced in bridging AI research and engineering, building intelligent applications and production-ready enterprise AI systems. Previously worked at **Tencent, HSBC, and IBM**.
 
-I have worked across research and industry, including Tencent, HSBC, and IBM, with experience spanning AI research, algorithm engineering, enterprise AI architecture, and intelligent applications.
+### 🛠️ Areas of Expertise
 
-### What I Build
+- 🤖 **LLM & RAG** · Enterprise knowledge systems and retrieval-augmented generation
+- 🧠 **AI Agents** · Agent architecture, multi-agent systems, and tool orchestration
+- 🔗 **Knowledge Engineering** · Knowledge graphs, ontologies, and semantic systems
+- 🏗️ **AI Architecture** · Scalable and production-ready AI platforms
+- 🚀 **Forward Deployed Engineering** · Translating business challenges into AI solutions
 
-- **LLM & RAG** — Enterprise knowledge systems, retrieval pipelines, and LLM applications.
-- **AI Agents** — Agent architecture, multi-agent orchestration, tool integration, and autonomous workflows.
-- **Knowledge Engineering** — Knowledge graphs, ontology engineering, and semantic systems.
-- **AI Architecture** — Scalable, reliable, and production-ready AI platforms.
-- **Forward Deployed Engineering** — Turning complex business problems into practical AI solutions.
+### 🔬 Current Focus
 
-### Current Focus
+- Agent Engineering and MCP
+- Enterprise AI and intelligent workflows
+- Ontology-driven knowledge systems
+- Reusable AI engineering tools
+- Forward Deployed Engineering (FDE)
 
-- Building reliable and production-ready AI agent systems.
-- Exploring agent engineering, MCP, and tool orchestration.
-- Applying ontology and knowledge engineering to enterprise AI.
-- Developing reusable AI engineering tools and architectures.
-- Practicing Forward Deployed Engineering (FDE).
+### 🎓 Research
 
-### Background
+Research interests: Machine Learning, Deep Learning, Probabilistic Graphical Models, NLP, and Document Intelligence.
 
-- Ph.D. in Computer Science — University of Fribourg, Switzerland.
-- AI / Data Science experience across Europe and China.
-- Previous experience at Tencent, HSBC, and IBM.
+### 📫 Connect
 
-### Research
-
-Research interests include Machine Learning, Deep Learning, Probabilistic Graphical Models, NLP, and Document Intelligence.
-
-### Let's Connect
-
-Interested in AI architecture, applied AI, agent engineering, and building intelligent systems that make a real impact.
-
-**GitHub:** [@ck-unifr](https://github.com/ck-unifr)
+- **GitHub:** [@ck-unifr](https://github.com/ck-unifr)
